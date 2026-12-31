@@ -1,8 +1,10 @@
 <div align="center">
 
-<a href="https://captchasonic.com"><img src="assets/banner.png" width="100%" alt="CaptchaSonic OCR. Pick a text captcha once. It is filled in on every visit."></a>
+<img src="assets/logo.svg" width="116" alt="CaptchaSonic OCR logo">
 
-### The Chrome extension that reads text captchas and types the answer
+# CaptchaSonic OCR
+
+**Pick a text captcha once. It is filled in on every visit.**
 
 [![Chrome 116 or newer](https://img.shields.io/badge/Chrome-116%2B-0756bd?style=flat-square&logo=googlechrome&logoColor=white)](#install)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-0756bd?style=flat-square)](#install)
@@ -24,13 +26,13 @@
 <p align="center">
   <a href="#quick-start">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/demo-still.png">
-      <img src="assets/demo.png" width="100%" alt="Demo: click the captcha, click the answer box, save the site. On the next visit the answer is filled in.">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo-still-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/demo-still-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.svg">
+      <img src="assets/demo-light.svg" width="100%" alt="Animation: click the captcha, click the answer box, save the site. On the next visit the mascot reads the new captcha and the letters land in the answer box.">
     </picture>
   </a>
 </p>
-
-<p align="center"><sub>The extension on a demo page</sub></p>
 
 ## Why CaptchaSonic OCR
 
